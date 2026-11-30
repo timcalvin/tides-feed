@@ -1419,5 +1419,34 @@
       }
     ],
     "difficulty": 1
+  },
+  {
+    "id": 50,
+    "date": "2026-12-01",
+    "title": "Getting around",
+    "tide": "RIDES",
+    "columns": [
+      {
+        "word": "TRUCK",
+        "cross": 1
+      },
+      {
+        "word": "TAXI",
+        "cross": 3
+      },
+      {
+        "word": "SEDAN",
+        "cross": 2
+      },
+      {
+        "word": "FERRY",
+        "cross": 1
+      },
+      {
+        "word": "BUS",
+        "cross": 2
+      }
+    ],
+    "difficulty": 1
   }
 ]
