@@ -1448,5 +1448,34 @@
       }
     ],
     "difficulty": 1
+  },
+  {
+    "id": 51,
+    "date": "2026-12-02",
+    "title": "Once upon a time",
+    "tide": "TALES",
+    "columns": [
+      {
+        "word": "WITCH",
+        "cross": 2
+      },
+      {
+        "word": "DRAGON",
+        "cross": 2
+      },
+      {
+        "word": "ELF",
+        "cross": 1
+      },
+      {
+        "word": "OGRE",
+        "cross": 3
+      },
+      {
+        "word": "BEAST",
+        "cross": 3
+      }
+    ],
+    "difficulty": 2
   }
 ]
