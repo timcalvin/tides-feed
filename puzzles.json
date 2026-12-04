@@ -1506,5 +1506,63 @@
       }
     ],
     "difficulty": 2
+  },
+  {
+    "id": 53,
+    "date": "2026-12-04",
+    "title": "Out on a\u2026",
+    "tide": "LIMBS",
+    "columns": [
+      {
+        "word": "ANKLE",
+        "cross": 3
+      },
+      {
+        "word": "HIP",
+        "cross": 1
+      },
+      {
+        "word": "ARM",
+        "cross": 2
+      },
+      {
+        "word": "ELBOW",
+        "cross": 2
+      },
+      {
+        "word": "WRIST",
+        "cross": 3
+      }
+    ],
+    "difficulty": 1
+  },
+  {
+    "id": 54,
+    "date": "2026-12-05",
+    "title": "Turn up the heat",
+    "tide": "COOKS",
+    "columns": [
+      {
+        "word": "POACH",
+        "cross": 3
+      },
+      {
+        "word": "BOIL",
+        "cross": 1
+      },
+      {
+        "word": "ROAST",
+        "cross": 1
+      },
+      {
+        "word": "BAKE",
+        "cross": 2
+      },
+      {
+        "word": "STEW",
+        "cross": 0
+      }
+    ],
+    "difficulty": 2
   }
 ]
