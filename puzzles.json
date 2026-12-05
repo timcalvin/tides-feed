@@ -1564,5 +1564,34 @@
       }
     ],
     "difficulty": 2
+  },
+  {
+    "id": 55,
+    "date": "2026-12-06",
+    "title": "Winter wonderland",
+    "tide": "SNOWY",
+    "columns": [
+      {
+        "word": "SLED",
+        "cross": 0
+      },
+      {
+        "word": "WINTER",
+        "cross": 2
+      },
+      {
+        "word": "FROST",
+        "cross": 2
+      },
+      {
+        "word": "WIND",
+        "cross": 0
+      },
+      {
+        "word": "ICY",
+        "cross": 2
+      }
+    ],
+    "difficulty": 1
   }
 ]
