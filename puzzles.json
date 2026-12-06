@@ -1593,5 +1593,34 @@
       }
     ],
     "difficulty": 1
+  },
+  {
+    "id": 56,
+    "date": "2026-12-07",
+    "title": "Home on the range",
+    "tide": "RANCH",
+    "columns": [
+      {
+        "word": "SPURS",
+        "cross": 3
+      },
+      {
+        "word": "LASSO",
+        "cross": 1
+      },
+      {
+        "word": "BRONCO",
+        "cross": 3
+      },
+      {
+        "word": "CACTUS",
+        "cross": 2
+      },
+      {
+        "word": "CHAPS",
+        "cross": 1
+      }
+    ],
+    "difficulty": 2
   }
 ]
