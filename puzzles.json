@@ -1622,5 +1622,34 @@
       }
     ],
     "difficulty": 2
+  },
+  {
+    "id": 57,
+    "date": "2026-12-08",
+    "title": "It's all \u2026 to me",
+    "tide": "GREEK",
+    "columns": [
+      {
+        "word": "SIGMA",
+        "cross": 2
+      },
+      {
+        "word": "RHO",
+        "cross": 0
+      },
+      {
+        "word": "BETA",
+        "cross": 1
+      },
+      {
+        "word": "THETA",
+        "cross": 2
+      },
+      {
+        "word": "KAPPA",
+        "cross": 0
+      }
+    ],
+    "difficulty": 3
   }
 ]
