@@ -1651,5 +1651,34 @@
       }
     ],
     "difficulty": 3
+  },
+  {
+    "id": 58,
+    "date": "2026-12-09",
+    "title": "Old MacDonald's chorus",
+    "tide": "CALLS",
+    "columns": [
+      {
+        "word": "QUACK",
+        "cross": 3
+      },
+      {
+        "word": "ROAR",
+        "cross": 2
+      },
+      {
+        "word": "HOWL",
+        "cross": 3
+      },
+      {
+        "word": "GROWL",
+        "cross": 4
+      },
+      {
+        "word": "HISS",
+        "cross": 2
+      }
+    ],
+    "difficulty": 2
   }
 ]
