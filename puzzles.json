@@ -1680,5 +1680,34 @@
       }
     ],
     "difficulty": 2
+  },
+  {
+    "id": 59,
+    "date": "2026-12-10",
+    "title": "Dig deep",
+    "tide": "ROOTS",
+    "columns": [
+      {
+        "word": "TURNIP",
+        "cross": 2
+      },
+      {
+        "word": "CARROT",
+        "cross": 4
+      },
+      {
+        "word": "ONION",
+        "cross": 3
+      },
+      {
+        "word": "BEET",
+        "cross": 3
+      },
+      {
+        "word": "RADISH",
+        "cross": 4
+      }
+    ],
+    "difficulty": 2
   }
 ]
