@@ -1709,5 +1709,34 @@
       }
     ],
     "difficulty": 2
+  },
+  {
+    "id": 60,
+    "date": "2026-12-11",
+    "title": "Anchors aweigh",
+    "tide": "SHIPS",
+    "columns": [
+      {
+        "word": "MAST",
+        "cross": 2
+      },
+      {
+        "word": "HULL",
+        "cross": 0
+      },
+      {
+        "word": "CABIN",
+        "cross": 3
+      },
+      {
+        "word": "PROW",
+        "cross": 0
+      },
+      {
+        "word": "STERN",
+        "cross": 0
+      }
+    ],
+    "difficulty": 3
   }
 ]
