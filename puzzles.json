@@ -1738,5 +1738,34 @@
       }
     ],
     "difficulty": 3
+  },
+  {
+    "id": 61,
+    "date": "2026-12-12",
+    "title": "Leg wear",
+    "tide": "PANTS",
+    "columns": [
+      {
+        "word": "CAPRIS",
+        "cross": 2
+      },
+      {
+        "word": "SLACKS",
+        "cross": 2
+      },
+      {
+        "word": "JEANS",
+        "cross": 3
+      },
+      {
+        "word": "SHORTS",
+        "cross": 4
+      },
+      {
+        "word": "CORDS",
+        "cross": 4
+      }
+    ],
+    "difficulty": 2
   }
 ]
