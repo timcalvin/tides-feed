@@ -1767,5 +1767,34 @@
       }
     ],
     "difficulty": 2
+  },
+  {
+    "id": 62,
+    "date": "2026-12-13",
+    "title": "Roasting chestnuts",
+    "tide": "FIRES",
+    "columns": [
+      {
+        "word": "FLUE",
+        "cross": 0
+      },
+      {
+        "word": "CHIMNEY",
+        "cross": 2
+      },
+      {
+        "word": "GRATE",
+        "cross": 1
+      },
+      {
+        "word": "EMBER",
+        "cross": 3
+      },
+      {
+        "word": "ASH",
+        "cross": 1
+      }
+    ],
+    "difficulty": 2
   }
 ]
