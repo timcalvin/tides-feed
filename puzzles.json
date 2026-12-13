@@ -1796,5 +1796,34 @@
       }
     ],
     "difficulty": 2
+  },
+  {
+    "id": 63,
+    "date": "2026-12-14",
+    "title": "Sharp grip",
+    "tide": "CLAWS",
+    "columns": [
+      {
+        "word": "RACCOON",
+        "cross": 3
+      },
+      {
+        "word": "LION",
+        "cross": 0
+      },
+      {
+        "word": "EAGLE",
+        "cross": 1
+      },
+      {
+        "word": "HAWK",
+        "cross": 2
+      },
+      {
+        "word": "LOBSTER",
+        "cross": 3
+      }
+    ],
+    "difficulty": 2
   }
 ]
