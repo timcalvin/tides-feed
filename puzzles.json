@@ -1825,5 +1825,34 @@
       }
     ],
     "difficulty": 2
+  },
+  {
+    "id": 64,
+    "date": "2026-12-15",
+    "title": "Geology class",
+    "tide": "ROCKS",
+    "columns": [
+      {
+        "word": "MARBLE",
+        "cross": 2
+      },
+      {
+        "word": "COAL",
+        "cross": 1
+      },
+      {
+        "word": "PUMICE",
+        "cross": 4
+      },
+      {
+        "word": "CHALK",
+        "cross": 4
+      },
+      {
+        "word": "BASALT",
+        "cross": 2
+      }
+    ],
+    "difficulty": 3
   }
 ]
