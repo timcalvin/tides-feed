@@ -1854,5 +1854,34 @@
       }
     ],
     "difficulty": 3
+  },
+  {
+    "id": 65,
+    "date": "2026-12-16",
+    "title": "Hold everything",
+    "tide": "PACKS",
+    "columns": [
+      {
+        "word": "POUCH",
+        "cross": 0
+      },
+      {
+        "word": "WALLET",
+        "cross": 1
+      },
+      {
+        "word": "SATCHEL",
+        "cross": 3
+      },
+      {
+        "word": "SACK",
+        "cross": 3
+      },
+      {
+        "word": "PURSE",
+        "cross": 3
+      }
+    ],
+    "difficulty": 2
   }
 ]
