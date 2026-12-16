@@ -1883,5 +1883,34 @@
       }
     ],
     "difficulty": 2
+  },
+  {
+    "id": 66,
+    "date": "2026-12-17",
+    "title": "Hot air",
+    "tide": "GASES",
+    "columns": [
+      {
+        "word": "OXYGEN",
+        "cross": 3
+      },
+      {
+        "word": "RADON",
+        "cross": 1
+      },
+      {
+        "word": "STEAM",
+        "cross": 0
+      },
+      {
+        "word": "NEON",
+        "cross": 1
+      },
+      {
+        "word": "SMOG",
+        "cross": 0
+      }
+    ],
+    "difficulty": 3
   }
 ]
