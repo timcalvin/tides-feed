@@ -1912,5 +1912,34 @@
       }
     ],
     "difficulty": 3
+  },
+  {
+    "id": 67,
+    "date": "2026-12-18",
+    "title": "Jewelry box",
+    "tide": "BLING",
+    "columns": [
+      {
+        "word": "BEAD",
+        "cross": 0
+      },
+      {
+        "word": "ANKLET",
+        "cross": 3
+      },
+      {
+        "word": "TIARA",
+        "cross": 1
+      },
+      {
+        "word": "PENDANT",
+        "cross": 2
+      },
+      {
+        "word": "RING",
+        "cross": 3
+      }
+    ],
+    "difficulty": 2
   }
 ]
