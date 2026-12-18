@@ -1941,5 +1941,34 @@
       }
     ],
     "difficulty": 2
+  },
+  {
+    "id": 68,
+    "date": "2026-12-19",
+    "title": "Fa la la la la",
+    "tide": "DECKS",
+    "columns": [
+      {
+        "word": "CANDLE",
+        "cross": 3
+      },
+      {
+        "word": "WREATH",
+        "cross": 2
+      },
+      {
+        "word": "PINECONE",
+        "cross": 4
+      },
+      {
+        "word": "STOCKING",
+        "cross": 4
+      },
+      {
+        "word": "TINSEL",
+        "cross": 3
+      }
+    ],
+    "difficulty": 2
   }
 ]
