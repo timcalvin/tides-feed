@@ -1970,5 +1970,34 @@
       }
     ],
     "difficulty": 2
+  },
+  {
+    "id": 69,
+    "date": "2026-12-20",
+    "title": "Wrap it up",
+    "tide": "GIFTS",
+    "columns": [
+      {
+        "word": "BAG",
+        "cross": 2
+      },
+      {
+        "word": "RIBBON",
+        "cross": 1
+      },
+      {
+        "word": "FOIL",
+        "cross": 0
+      },
+      {
+        "word": "TAPE",
+        "cross": 0
+      },
+      {
+        "word": "TISSUE",
+        "cross": 2
+      }
+    ],
+    "difficulty": 1
   }
 ]
