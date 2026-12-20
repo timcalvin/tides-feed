@@ -1999,5 +1999,34 @@
       }
     ],
     "difficulty": 1
+  },
+  {
+    "id": 70,
+    "date": "2026-12-21",
+    "title": "Over the moon",
+    "tide": "LUNAR",
+    "columns": [
+      {
+        "word": "HALF",
+        "cross": 2
+      },
+      {
+        "word": "FULL",
+        "cross": 1
+      },
+      {
+        "word": "NEW",
+        "cross": 0
+      },
+      {
+        "word": "WAXING",
+        "cross": 1
+      },
+      {
+        "word": "ORBIT",
+        "cross": 1
+      }
+    ],
+    "difficulty": 3
   }
 ]
