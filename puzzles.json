@@ -2057,5 +2057,34 @@
       }
     ],
     "difficulty": 3
+  },
+  {
+    "id": 72,
+    "date": "2026-12-23",
+    "title": "Safety in numbers",
+    "tide": "HERDS",
+    "columns": [
+      {
+        "word": "ELEPHANT",
+        "cross": 4
+      },
+      {
+        "word": "ELK",
+        "cross": 0
+      },
+      {
+        "word": "ZEBRA",
+        "cross": 3
+      },
+      {
+        "word": "REINDEER",
+        "cross": 4
+      },
+      {
+        "word": "MOOSE",
+        "cross": 3
+      }
+    ],
+    "difficulty": 2
   }
 ]
