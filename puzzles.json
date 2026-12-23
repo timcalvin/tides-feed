@@ -2086,5 +2086,34 @@
       }
     ],
     "difficulty": 2
+  },
+  {
+    "id": 73,
+    "date": "2026-12-24",
+    "title": "Visions of sugarplums",
+    "tide": "SLEEP",
+    "columns": [
+      {
+        "word": "SNORE",
+        "cross": 0
+      },
+      {
+        "word": "PILLOW",
+        "cross": 2
+      },
+      {
+        "word": "DREAM",
+        "cross": 2
+      },
+      {
+        "word": "BED",
+        "cross": 1
+      },
+      {
+        "word": "NAP",
+        "cross": 2
+      }
+    ],
+    "difficulty": 1
   }
 ]
