@@ -2115,5 +2115,34 @@
       }
     ],
     "difficulty": 1
+  },
+  {
+    "id": 74,
+    "date": "2026-12-25",
+    "title": "\u2026 Christmas!",
+    "tide": "MERRY",
+    "columns": [
+      {
+        "word": "ORNAMENT",
+        "cross": 4
+      },
+      {
+        "word": "SLEIGH",
+        "cross": 2
+      },
+      {
+        "word": "CAROL",
+        "cross": 2
+      },
+      {
+        "word": "TREE",
+        "cross": 1
+      },
+      {
+        "word": "HOLLY",
+        "cross": 4
+      }
+    ],
+    "difficulty": 1
   }
 ]
