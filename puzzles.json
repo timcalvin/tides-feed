@@ -2144,5 +2144,34 @@
       }
     ],
     "difficulty": 1
+  },
+  {
+    "id": 75,
+    "date": "2026-12-26",
+    "title": "Set the \u2026",
+    "tide": "TABLE",
+    "columns": [
+      {
+        "word": "TRAY",
+        "cross": 0
+      },
+      {
+        "word": "GLASS",
+        "cross": 2
+      },
+      {
+        "word": "BOWL",
+        "cross": 0
+      },
+      {
+        "word": "PLATE",
+        "cross": 1
+      },
+      {
+        "word": "KNIFE",
+        "cross": 4
+      }
+    ],
+    "difficulty": 1
   }
 ]
