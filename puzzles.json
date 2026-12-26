@@ -2173,5 +2173,34 @@
       }
     ],
     "difficulty": 1
+  },
+  {
+    "id": 76,
+    "date": "2026-12-27",
+    "title": "Spin the dial",
+    "tide": "GENRE",
+    "columns": [
+      {
+        "word": "REGGAE",
+        "cross": 2
+      },
+      {
+        "word": "BLUES",
+        "cross": 3
+      },
+      {
+        "word": "PUNK",
+        "cross": 2
+      },
+      {
+        "word": "ROCK",
+        "cross": 0
+      },
+      {
+        "word": "OPERA",
+        "cross": 2
+      }
+    ],
+    "difficulty": 2
   }
 ]
