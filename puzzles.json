@@ -2202,5 +2202,34 @@
       }
     ],
     "difficulty": 2
+  },
+  {
+    "id": 77,
+    "date": "2026-12-28",
+    "title": "Into the forest",
+    "tide": "WOODS",
+    "columns": [
+      {
+        "word": "WOLF",
+        "cross": 0
+      },
+      {
+        "word": "FOX",
+        "cross": 1
+      },
+      {
+        "word": "COYOTE",
+        "cross": 3
+      },
+      {
+        "word": "BADGER",
+        "cross": 2
+      },
+      {
+        "word": "SKUNK",
+        "cross": 0
+      }
+    ],
+    "difficulty": 2
   }
 ]
