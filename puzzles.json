@@ -2231,5 +2231,34 @@
       }
     ],
     "difficulty": 2
+  },
+  {
+    "id": 78,
+    "date": "2026-12-29",
+    "title": "If the \u2026 fits",
+    "tide": "SHOES",
+    "columns": [
+      {
+        "word": "GALOSH",
+        "cross": 4
+      },
+      {
+        "word": "HEEL",
+        "cross": 0
+      },
+      {
+        "word": "CLOG",
+        "cross": 2
+      },
+      {
+        "word": "WEDGE",
+        "cross": 1
+      },
+      {
+        "word": "FLATS",
+        "cross": 4
+      }
+    ],
+    "difficulty": 2
   }
 ]
