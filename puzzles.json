@@ -2260,5 +2260,34 @@
       }
     ],
     "difficulty": 2
+  },
+  {
+    "id": 79,
+    "date": "2026-12-30",
+    "title": "Cover your ears",
+    "tide": "NOISY",
+    "columns": [
+      {
+        "word": "THUNDER",
+        "cross": 3
+      },
+      {
+        "word": "HORN",
+        "cross": 1
+      },
+      {
+        "word": "TRAIN",
+        "cross": 3
+      },
+      {
+        "word": "WHISTLE",
+        "cross": 3
+      },
+      {
+        "word": "BABY",
+        "cross": 3
+      }
+    ],
+    "difficulty": 2
   }
 ]
