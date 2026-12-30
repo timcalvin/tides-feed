@@ -1,9 +1,5 @@
 [
   {
-    "date": "2026-12-31",
-    "sealed": "hD8ovC8bDALaudJ6/T3Z+0idYU45bzqHfvJeFtkbkmWsQiFQ1WXZc4yhFoLIdOpb8+YKU4mOV0W+nldtXJ+8Dei3tNDFaL0Y3IIKWXi6wjzYp6o7FwZ837d42j0cehXfv5faiCx4Q4g2ItqSAb+xwjaOWsy5T6Gv+Sp8xKBxVrx0js3obi0ukUYMK0DAPx+8B1KK9dSsEEUZGs5hLXbHdaCkrqZgW6QJygWRMxLpK5XGslzzUXXTpptZcf+dFYpP1YtK4SonIEbppFi30GVA/om44VJqYWXkg7zvkERfQXeyYIaqhFvN+eAmyfI="
-  },
-  {
     "date": "2027-01-01",
     "sealed": "CxxRqvSb8qY1uheXmvxmB+rPyui9xXgAexT4sCM0rwO0CCUEyPvGhUS3QVFBk10qSZ5mFBJDZW/uGpWiQE+juSI3BiM5/UlMUNEm0VXWGa5R5/eegcvL1OwscnqU2e5CWBQvQ5rJ/ecrK4V859bCve5q/OZSqXgerEKwjaxuXroqbdenDIlGmDXF55wSls5gzJRxsTCNMtEwcT7OQG6GWuKZv5vyNEb27PnxNZkgkceYurNVvZ+eOYvSnFe4nqgtZCKsoRaUZMQgn61XudFOe+CcX8aPAnFHBrYZlX4y1YQO/dSA9blpSaY="
   },
@@ -22,5 +18,9 @@
   {
     "date": "2027-01-05",
     "sealed": "6UgKw3J7zPGJm+XqbmVLVk6dFqDDeeLoQbTljTSFr483HlhtxKQF4+9j9WUjfflpn6MKddYHuos7hNHlWhBkA2Tpt7pjqWedTuA9k9860z/W6aV58R1m9S2xsstScPsP11XYQym5+buEe4UtMSphXoKJsNscqF+9RK6WSwDC5Bhyqp6XOHgwhLoWltcLbPfnVXZrM1EtZ6iv+D/mGOVTche74gJrvFFcfb/9mUZLmOOnpcgxQGGm3x2wbLawUvPjchz1LtZv+pUi9xZiCHhrHEqqwNLQ8rGlbwUyK+hgIr1d+w=="
+  },
+  {
+    "date": "2027-01-06",
+    "sealed": "H5G3FXwL3a8qpnnm/cLARmbZgji2MBz8r6YbFMxpZdaAO/tv8XMNIFaKf7jkJ/4pOTNHCn5fVMRN42XnJ6PNjazwO0S60RBVP59hr+2vSMqu/NsXJ8agd0bAgaebL5uAi99g2Gyup7pNk9UHXOdiGtmzBU5xlBDOMTYOp84e2fVEGVcd75qwwiPdHbzg8rcjemeiXSYaXGmNwFeqdpabD+6KJ5E2NVOM+J5amduuh2zdFg4K1sd/GM5s2NuA1LyBgu6of+TgZt786YURjMmSjA9rMKkem/4lxd4miDF/WbPE"
   }
 ]

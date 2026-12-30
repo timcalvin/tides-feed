@@ -2289,5 +2289,34 @@
       }
     ],
     "difficulty": 2
+  },
+  {
+    "id": 80,
+    "date": "2026-12-31",
+    "title": "Countdown to midnight",
+    "tide": "CLOCK",
+    "columns": [
+      {
+        "word": "FACE",
+        "cross": 2
+      },
+      {
+        "word": "ALARM",
+        "cross": 1
+      },
+      {
+        "word": "HOUR",
+        "cross": 1
+      },
+      {
+        "word": "SECOND",
+        "cross": 2
+      },
+      {
+        "word": "TOCK",
+        "cross": 3
+      }
+    ],
+    "difficulty": 2
   }
 ]
