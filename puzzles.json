@@ -2318,5 +2318,34 @@
       }
     ],
     "difficulty": 2
+  },
+  {
+    "id": 81,
+    "date": "2027-01-01",
+    "title": "New Year's resolutions",
+    "tide": "GOALS",
+    "columns": [
+      {
+        "word": "GYM",
+        "cross": 0
+      },
+      {
+        "word": "JOG",
+        "cross": 1
+      },
+      {
+        "word": "LEARN",
+        "cross": 2
+      },
+      {
+        "word": "WALK",
+        "cross": 2
+      },
+      {
+        "word": "SAVE",
+        "cross": 0
+      }
+    ],
+    "difficulty": 1
   }
 ]
