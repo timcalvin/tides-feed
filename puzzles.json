@@ -2347,5 +2347,34 @@
       }
     ],
     "difficulty": 1
+  },
+  {
+    "id": 82,
+    "date": "2027-01-02",
+    "title": "Library card",
+    "tide": "READS",
+    "columns": [
+      {
+        "word": "PRIMER",
+        "cross": 1
+      },
+      {
+        "word": "NOVEL",
+        "cross": 3
+      },
+      {
+        "word": "CATALOG",
+        "cross": 3
+      },
+      {
+        "word": "DIARY",
+        "cross": 0
+      },
+      {
+        "word": "SAGA",
+        "cross": 0
+      }
+    ],
+    "difficulty": 3
   }
 ]
