@@ -2376,5 +2376,34 @@
       }
     ],
     "difficulty": 3
+  },
+  {
+    "id": 83,
+    "date": "2027-01-03",
+    "title": "Fire it up",
+    "tide": "GRILL",
+    "columns": [
+      {
+        "word": "BURGER",
+        "cross": 3
+      },
+      {
+        "word": "RIBS",
+        "cross": 0
+      },
+      {
+        "word": "CHICKEN",
+        "cross": 2
+      },
+      {
+        "word": "SALMON",
+        "cross": 2
+      },
+      {
+        "word": "FILLET",
+        "cross": 3
+      }
+    ],
+    "difficulty": 2
   }
 ]
